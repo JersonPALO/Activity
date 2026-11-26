@@ -1,4 +1,4 @@
-import React, { useContext } from 'react';
+import { useContext } from 'react';
 import { View, Text, FlatList, Pressable, StyleSheet } from 'react-native';
 import { AppContext } from './AppContext';
 

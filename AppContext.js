@@ -1,4 +1,4 @@
-import React, { createContext, useState } from 'react';
+import { createContext, useState } from 'react';
 
 // Global state lives here, so no props need to be passed between screens.
 export const AppContext = createContext();

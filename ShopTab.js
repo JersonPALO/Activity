@@ -1,13 +1,13 @@
-import React, { useContext } from 'react';
+import { useContext } from 'react';
 import { View, Text, FlatList, Pressable, StyleSheet } from 'react-native';
 import { AppContext } from './AppContext';
 
 const PRODUCTS = [
-  { id: '1', name: 'Notebook', price: 45 },
-  { id: '2', name: 'Ballpen', price: 15 },
-  { id: '3', name: 'Backpack', price: 650 },
-  { id: '4', name: 'Water Bottle', price: 250 },
-  { id: '5', name: 'Headphones', price: 899 },
+  { id: '1', name: 'Notebook', price: 30 },
+  { id: '2', name: 'Ballpen', price: 10 },
+  { id: '3', name: 'Backpack', price: 400 },
+  { id: '4', name: 'Water Bottle', price: 30 },
+  { id: '5', name: 'Headphones', price: 450 },
 ];
 
 export default function ShopTab() {
